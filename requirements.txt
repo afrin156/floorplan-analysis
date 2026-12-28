@@ -1,0 +1,9 @@
+ultralytics
+fastapi
+uvicorn
+python-multipart
+streamlit
+opencv-python
+numpy
+pytest
+httpx
